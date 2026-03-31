@@ -1,0 +1,44 @@
+/* ===== Google Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+/* ===== Components ===== */
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/form.css");
+
+/* ===== Variables ===== */
+:root {
+  --purple: #6C63FF;
+  --purple-dark: #574fd6;
+  --black: #1a1a1a;
+  --grey: #888;
+  --light-grey: #e5e5e5;
+  --white: #ffffff;
+}
+
+/* ===== General ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--white);
+  color: var(--black);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--light-grey);
+  margin: 0 80px;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}

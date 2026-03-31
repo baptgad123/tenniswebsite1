@@ -1,0 +1,14 @@
+.container {
+  padding: 80px 80px 60px;
+  max-width: 1200px;
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 60px 24px 40px;
+  }
+
+  hr {
+    margin: 0 24px;
+  }
+}
